@@ -1,0 +1,65 @@
+body{
+    background-color: hsl(47, 88%, 63%);
+    margin: 0;
+    padding: 0;
+    padding: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.Card{
+    background-color: #ffffff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 8px 8px 0px black;
+}
+.Card img{
+    width: 100%;
+    border-radius: 15px;
+}
+h4{
+    font-family: figtree-medium, sans-serif;
+    font-size: 12px;
+    background-color: hsla(47, 88%, 63%, 0.745);
+    width: 80px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    color: #000000
+}
+h2{
+    font-family: figtree-extrabold, sans-serif;
+    font-size: 24px;
+    font-weight: 750;
+    color: #000000;
+}
+h2:hover{
+    color: rgb(177, 166, 11);
+    cursor: pointer;
+}
+p{
+    font-family: figtree-regular, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: hsl(0, 0%, 42%);
+}
+.tutor{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.tutor img{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+.tutor-name{
+    font-family: figtree-extra-bold, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #000000;
+}
